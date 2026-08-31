@@ -1,0 +1,11 @@
+{
+  "name": "crypto-market-root",
+  "version": "1.0.0",
+  "description": "Root runner for Crypto Market Backend",
+  "scripts": {
+    "dev": "npm run dev --prefix backend",
+    "start": "npm start --prefix backend",
+    "seed": "npm run seed --prefix backend",
+    "install:all": "npm install --prefix backend"
+  }
+}
